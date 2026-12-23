@@ -6,7 +6,7 @@ A repo for skills: reusable instructions that teach Claude how to handle specifi
 
 | Skill | What it does |
 |---|---|
-| [plan-flow](plan-flow/SKILL.md) | Ends every plan with a Mermaid flow diagram and a one-line TL;DR, and pairs each step with the tests it needs.
+| [plan-flow](plan-flow/SKILL.md) | Opens every plan with open questions and recommended answers for you to decide, ends it with a Mermaid flow diagram and a one-line TL;DR, pairs each step with the tests it needs, and summarizes what changed after each completed step. |
 
 ## Using a skill
 
